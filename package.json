@@ -1,0 +1,12 @@
+{
+  "name": "baatchit",
+  "version": "1.0.0",
+  "description": "BAATCHIT — Real-time Chat Application",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": ["chat", "real-time", "socket.io", "baatchit"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BAATCHIT — Real-Time Chat</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     BAATCHIT LANDING / JOIN SCREEN
+===================================================== -->
+
+<div id="join-overlay" class="join-overlay active">
+
+  <!-- Background effects -->
+  <div class="landing-bg">
+      <div class="bg-grid"></div>
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <div class="glow glow-three"></div>
+
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="orbit orbit-three"></div>
+  </div>
+
+
+  <!-- =================================================
+       TOP BRAND
+  ================================================= -->
+
+  <div class="landing-brand">
+
+      <div class="landing-logo">
+          <i class="fa-solid fa-comments"></i>
+      </div>
+
+      <div class="landing-brand-text">
+
+          <h1>baatchit</h1>
+
+          <p>
+              Real-time conversations
+          </p>
+
+      </div>
+
+  </div>
+
+
+  
+
+
+  <!-- =================================================
+       MAIN CONTENT
+  ================================================= -->
+
+  <div class="landing-content">
+
+
+      <!-- =================================================
+           LEFT SIDE — SLIDESHOW
+      ================================================= -->
+
+      <section class="landing-left">
+
+          <div class="slide-content active">
+
+              <div class="slide-small-title">
+                  WELCOME TO
+              </div>
+
+              <h2>
+                  BAATCHIT
+              </h2>
+
+              <div class="title-line"></div>
+
+              <p class="slide-description">
+                  Enter your name and join the conversation.
+                  No registration required.
+              </p>
+
+
+              <div class="feature-list">
+
+                  <div class="feature-item">
+
+                      <div class="feature-icon">
+                          <i class="fa-solid fa-bolt"></i>
+                      </div>
+
+                      <div>
+                          <h3>
+                              Real-time Messaging
+                          </h3>
+
+                          <p>
+                              Instant delivery, always in sync
+                          </p>
+                      </div>
+
+                  </div>
+
+
+                  <div class="feature-item">
+
+                      <div class="feature-icon">
+                          <i class="fa-solid fa-users"></i>
+                      </div>
+
+                      <div>
+                          <h3>
+                              Active Community
+                          </h3>
+
+                          <p>
+                              Join and chat with others in real-time
+                          </p>
+                      </div>
+
+                  </div>
+
+
+                  <div class="feature-item">
+
+                      <div class="feature-icon">
+                          <i class="fa-solid fa-shield-halved"></i>
+                      </div>
+
+                      <div>
+                          <h3>
+                              Safe & Secure
+                          </h3>
+
+                          <p>
+                              Your conversations are protected
+                          </p>
+                      </div>
+
+                  </div>
+
+              </div>
+
+          </div>
+
+
+          <!-- SLIDER CONTROLS -->
+
+          <div class="slider-controls">
+
+              <button
+                  id="slide-prev"
+                  class="slider-arrow"
+                  type="button"
+              >
+                  <i class="fa-solid fa-chevron-left"></i>
+              </button>
+
+
+              <div class="slider-dots">
+
+                  <span
+                      class="slider-dot active"
+                      data-slide="0"
+                  ></span>
+
+                  <span
+                      class="slider-dot"
+                      data-slide="1"
+                  ></span>
+
+                  <span
+                      class="slider-dot"
+                      data-slide="2"
+                  ></span>
+
+              </div>
+
+
+              <button
+                  id="slide-next"
+                  class="slider-arrow"
+                  type="button"
+              >
+                  <i class="fa-solid fa-chevron-right"></i>
+              </button>
+
+          </div>
+
+      </section>
+
+
+
+      <!-- =================================================
+           RIGHT SIDE — JOIN CARD
+      ================================================= -->
+
+      <section class="join-glass-card">
+
+
+          <!-- Logo -->
+
+          <div class="join-card-logo">
+
+              <div class="join-logo-ring">
+
+                  <div class="join-logo-icon">
+
+                      <i class="fa-solid fa-comments"></i>
+
+                  </div>
+
+              </div>
+
+          </div>
+
+
+          <!-- Brand -->
+
+          <h2 class="join-card-title">
+              baatchit
+          </h2>
+
+          <p class="join-card-subtitle">
+              Real-time conversations, made simple.
+          </p>
+
+
+          <div class="join-card-line">
+              <span></span>
+          </div>
+
+
+          <!-- Live -->
+
+          <div class="join-live-badge">
+
+              <span class="live-dot"></span>
+
+              <span>
+                  Live chat
+              </span>
+
+          </div>
+
+
+          <!-- Name -->
+
+          <div class="join-input-group">
+
+            <label for="username-input">
+                YOUR NAME
+            </label>
+        
+            <div class="join-input-wrapper">
+        
+                <i class="fa-regular fa-user"></i>
+        
+                <input
+                    id="username-input"
+                    type="text"
+                    maxlength="24"
+                    placeholder="Enter your name"
+                    autocomplete="off"
+                >
+        
+            </div>
+        
+        </div>
+        
+        <div class="join-input-group">
+        
+            <label for="access-code-input">
+                ROOM CODE
+            </label>
+        
+            <div class="join-input-wrapper">
+        
+                <i class="fa-solid fa-key"></i>
+        
+                <input
+                    id="access-code-input"
+                    type="text"
+                    maxlength="20"
+                    placeholder="Enter room code"
+                    autocomplete="off"
+                >
+        
+            </div>
+        
+        </div>
+          <!-- Enter -->
+
+          <button
+              id="join-btn"
+              type="button"
+              class="premium-join-btn"
+          >
+
+              <span>
+                  Enter Chat
+              </span>
+
+              <i class="fa-solid fa-arrow-right"></i>
+
+          </button>
+          <div class="create-room-divider">
+            <span></span>
+            <strong>OR</strong>
+            <span></span>
+        </div>
+          <button
+    id="create-room-btn"
+    type="button"
+    class="create-room-btn"
+>
+    <i class="fa-solid fa-plus"></i>
+    Create Room
+</button>
+
+
+          <!-- Security -->
+
+          <div class="security-note">
+
+              <i class="fa-solid fa-shield-halved"></i>
+
+              <span>
+                  Your conversation is protected
+              </span>
+
+          </div>
+
+
+          <!-- Developer -->
+
+          <div class="developer-signature">
+
+              <span>
+                  Crafted with
+              </span>
+
+              <span class="signature-heart">
+                  ♥
+              </span>
+
+              <span>
+                  by
+              </span>
+
+              <strong>
+                  TechVilla0411
+              </strong>
+
+          </div>
+
+      </section>
+
+  </div>
+
+</div>
+
+<!-- ================= MAIN CHAT ================= -->
+
+<div id="app" class="app hidden">
+
+    <!-- HEADER -->
+
+    <header class="topbar">
+
+        <div class="topbar-brand">
+
+            <div class="topbar-logo">
+                <i class="fa-solid fa-comments"></i>
+            </div>
+
+            <div>
+
+                <div class="topbar-title">
+                    baatchit
+                </div>
+
+                <div class="topbar-subtitle">
+                    Real-time conversations
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="topbar-actions">
+
+            <div class="online-badge">
+
+                <span class="online-dot"></span>
+
+                <span>
+                    <span id="online-count">0</span> online
+                </span>
+
+            </div>
+
+            <button
+                id="members-btn"
+                class="header-action"
+                title="Members"
+            >
+                <i class="fa-solid fa-users"></i>
+            </button>
+
+            <button
+                id="logout-btn"
+                class="header-action exit-button"
+                title="Exit chat"
+            >
+                <i class="fa-solid fa-right-from-bracket"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- CHAT HEADER -->
+
+<div class="chat-header">
+
+  <div class="chat-room-info">
+
+      <div id="header-emoji" class="room-icon">
+          💬
+      </div>
+
+      <div>
+
+          <h2 id="header-room-name">
+              General
+          </h2>
+
+          <p id="header-room-desc">
+              General discussions
+          </p>
+
+      </div>
+
+  </div>
+
+  <div class="chat-header-actions">
+
+    <div class="chat-status">
+        <span class="status-dot"></span>
+        Live
+    </div>
+
+    <!-- Background Button -->
+    <button
+        id="background-btn"
+        class="header-action"
+        type="button"
+        title="Change chat background"
+    >
+        <i class="fa-solid fa-image"></i>
+    </button>
+
+</div>
+
+</div>
+<!-- CHAT BACKGROUND MENU -->
+
+<div id="background-menu" class="background-menu">
+
+    <div class="background-menu-header">
+
+        <div>
+            <h3>Chat Background</h3>
+            <p>Choose your chat style</p>
+        </div>
+
+        <button
+            id="close-background-btn"
+            class="background-close"
+            type="button"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+
+    <div class="background-options">
+
+        <!-- Default -->
+        <button
+            class="background-option active"
+            data-background="default"
+            type="button"
+        >
+            <span class="background-preview default-preview"></span>
+
+            <span>
+                <strong>Default</strong>
+                <small>Clean & simple</small>
+            </span>
+        </button>
+
+
+        <!-- Lavender -->
+        <button
+            class="background-option"
+            data-background="lavender"
+            type="button"
+        >
+            <span class="background-preview lavender-preview"></span>
+
+            <span>
+                <strong>Lavender</strong>
+                <small>BAATCHIT theme</small>
+            </span>
+        </button>
+
+
+        <!-- Soft -->
+        <button
+            class="background-option"
+            data-background="soft"
+            type="button"
+        >
+            <span class="background-preview soft-preview"></span>
+
+            <span>
+                <strong>Soft</strong>
+                <small>Minimal</small>
+            </span>
+        </button>
+
+
+        <!-- Dark -->
+        <button
+            class="background-option"
+            data-background="dark"
+            type="button"
+        >
+            <span class="background-preview dark-preview"></span>
+
+            <span>
+                <strong>Dark</strong>
+                <small>Night mode</small>
+            </span>
+        </button>
+
+
+        <!-- Custom -->
+        <label class="background-option custom-background-option">
+
+            <span class="background-preview custom-preview">
+                <i class="fa-solid fa-upload"></i>
+            </span>
+
+            <span>
+                <strong>Custom Image</strong>
+                <small>Choose your image</small>
+            </span>
+
+            <input
+                type="file"
+                id="background-upload"
+                accept="image/*"
+                hidden
+            >
+
+        </label>
+
+    </div>
+
+
+    <button
+        id="reset-background-btn"
+        class="reset-background-btn"
+        type="button"
+    >
+        <i class="fa-solid fa-rotate-left"></i>
+        Reset Background
+    </button>
+
+</div>
+    <!-- CHAT AREA -->
+
+    <main id="messages-container" class="messages-container">
+
+        <div id="messages-inner" class="messages-inner">
+
+            <!-- Messages inserted by JS -->
+
+        </div>
+
+    </main>
+
+
+    <!-- TYPING -->
+
+    <div id="typing-bar" class="typing-bar">
+
+        <span id="typing-text"></span>
+
+    </div>
+
+
+    <!-- MESSAGE INPUT -->
+
+    <div class="composer-area">
+
+        <div class="composer">
+
+            <button
+                id="emoji-btn"
+                class="composer-button"
+                type="button"
+                title="Emoji"
+            >
+                <i class="fa-regular fa-face-smile"></i>
+            </button>
+
+            <textarea
+                id="message-input"
+                rows="1"
+                maxlength="2000"
+                placeholder="Type a message..."
+                autocomplete="off"
+            ></textarea>
+
+            <button
+                id="send-btn"
+                class="send-button"
+                type="button"
+                disabled
+                title="Send message"
+            >
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </div>
+
+        <div id="emoji-picker" class="emoji-picker"></div>
+
+    </div>
+
+
+    <!-- MEMBERS PANEL -->
+
+    <aside id="members-panel" class="members-panel hidden">
+
+        <div class="members-header">
+
+            <div>
+
+                <h3>Members</h3>
+
+                <p id="members-count">
+                    0 people online
+                </p>
+
+            </div>
+
+            <button
+                id="close-members-btn"
+                class="close-panel"
+                type="button"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <ul id="members-list" class="members-list"></ul>
+
+    </aside>
+
+
+    <!-- TOAST -->
+
+    <div id="toast-container" class="toast-container"></div>
+
+</div>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/app.js"></script>
+
+</body>
+</html>
