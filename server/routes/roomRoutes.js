@@ -6,12 +6,12 @@ const {
     joinRoom
 } = require("../controllers/roomController");
 
-const { protect } = require("../middleware/authMiddleware");
+
 
 // Create room
-router.post("/create", protect, createRoom);
+router.post("/create", createRoom);
 
 // Join room
-router.post("/join", protect, joinRoom);
+router.post("/join", joinRoom);
 
 module.exports = router;

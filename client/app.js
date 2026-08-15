@@ -799,12 +799,7 @@ if (createRoomBtn) {
 
             try {
 
-                const token = localStorage.getItem("token");
-
-if (!token) {
-    showToast("Please login first.", "error");
-    return;
-}
+              
 
 const response = await fetch(
     "/api/rooms/create",
@@ -812,7 +807,7 @@ const response = await fetch(
         method: "POST",
         headers: {
             "Content-Type": "application/json",
-            "Authorization": `Bearer ${token}`
+           
         },
         body: JSON.stringify({
             name: "Chat Room",

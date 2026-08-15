@@ -42,7 +42,6 @@ exports.createRoom = async (req, res) => {
         const room = await Room.create({
             name: name.trim(),
             accessCode: accessCode,
-            createdBy: req.user._id,
             maxUsers: maxUsers || 50
         });
 
