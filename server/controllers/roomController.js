@@ -1,5 +1,5 @@
 const crypto = require("crypto");
-const Room = require("../models/Room");
+const Room = require("../models/room");
 
 // Generate unique room code
 const generateRoomCode = () => {
