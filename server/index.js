@@ -16,7 +16,7 @@ const chatRoutes = require("./routes/chatRoutes");
 const roomRoutes = require("./routes/roomRoutes");
 const jwt = require("jsonwebtoken");
 const User = require("./models/User");
-const Room = require("./models/Room");
+const Room = require("./models/room");
 
 const app = express();
 const server = http.createServer(app);
