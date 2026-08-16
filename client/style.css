@@ -3738,3 +3738,49 @@ body {
     padding-right: 7px !important;
   }
 }
+/* =====================================================
+   FINAL MOBILE LANDING PAGE FIX
+   Prevent logo/card from getting clipped
+===================================================== */
+
+@media (max-width: 700px) {
+
+  .join-overlay {
+    width: 100% !important;
+    min-height: 100dvh !important;
+    height: auto !important;
+
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+
+    padding: 24px 12px 30px !important;
+  }
+
+  .join-glass-card {
+    width: min(460px, 100%) !important;
+    max-width: 100% !important;
+
+    margin: 20px auto !important;
+
+    transform: none !important;
+  }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 420px) {
+
+  .join-overlay {
+    padding: 16px 10px 25px !important;
+  }
+
+  .join-glass-card {
+    width: 100% !important;
+    margin: 10px auto !important;
+  }
+}
