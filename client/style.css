@@ -3382,10 +3382,43 @@ body {
   display: flex !important;
 }
 /* =====================================================
-   FINAL MOBILE CHAT HEADER FIX
+   BAATCHIT FINAL RESPONSIVE SYSTEM
+   DESKTOP + TABLET + MOBILE
 ===================================================== */
 
+@media (max-width: 1000px) {
+
+  .topbar {
+    padding: 0 20px;
+  }
+
+  .chat-header {
+    padding: 0 20px;
+  }
+
+  .messages-inner {
+    width: calc(100% - 40px);
+  }
+
+  .composer-area {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .msg-content {
+    max-width: 78%;
+  }
+}
+
+
 @media (max-width: 700px) {
+
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
 
   #app:not(.hidden) {
     width: 100% !important;
@@ -3396,114 +3429,312 @@ body {
     overflow: hidden !important;
   }
 
+  /* TOP BAR */
+
   #app:not(.hidden) .topbar {
     width: 100% !important;
-    height: 64px !important;
-    min-height: 64px !important;
-    flex: 0 0 64px !important;
+    height: 60px !important;
+    min-height: 60px !important;
+    flex: 0 0 60px !important;
 
     display: flex !important;
     align-items: center !important;
     justify-content: space-between !important;
 
-    padding: 0 12px !important;
-
+    padding: 0 10px !important;
     position: relative !important;
-    z-index: 9999 !important;
-
-    visibility: visible !important;
-    opacity: 1 !important;
+    z-index: 100 !important;
   }
 
-  #app:not(.hidden) .topbar-brand {
-    display: flex !important;
-    align-items: center !important;
-    gap: 8px !important;
-
-    min-width: 0 !important;
+  .topbar-brand {
+    min-width: 0;
+    gap: 8px;
   }
 
-  #app:not(.hidden) .topbar-logo {
-    display: flex !important;
+  .topbar-logo {
+    width: 35px !important;
+    height: 35px !important;
+    min-width: 35px !important;
+    font-size: 14px !important;
+  }
 
-    width: 36px !important;
-    height: 36px !important;
-    min-width: 36px !important;
-
+  .topbar-title {
     font-size: 15px !important;
+    line-height: 1;
   }
 
-  #app:not(.hidden) .topbar-title {
-    display: block !important;
-    font-size: 15px !important;
-    font-weight: 800 !important;
-  }
-
-  #app:not(.hidden) .topbar-subtitle {
+  .topbar-subtitle {
     display: none !important;
   }
 
-  #app:not(.hidden) .topbar-actions {
-    display: flex !important;
-    align-items: center !important;
-    gap: 6px !important;
-
-    margin-left: auto !important;
+  .topbar-actions {
+    gap: 5px !important;
+    margin-left: auto;
   }
 
-  #app:not(.hidden) .online-badge {
-    display: flex !important;
-
-    padding: 7px 8px !important;
+  .online-badge {
+    padding: 6px 8px !important;
+    gap: 5px !important;
     font-size: 10px !important;
   }
 
-  #app:not(.hidden) .header-action {
-    display: flex !important;
+  .online-dot {
+    width: 6px;
+    height: 6px;
+  }
 
+  .header-action {
+    width: 35px !important;
+    height: 35px !important;
+    min-width: 35px !important;
+    border-radius: 10px !important;
+  }
+
+  .exit-button {
+    display: flex !important;
+    visibility: visible !important;
+  }
+
+  /* CHAT HEADER */
+
+  .chat-header {
+    width: 100%;
+    height: 62px !important;
+    min-height: 62px !important;
+    flex: 0 0 62px !important;
+    padding: 0 10px !important;
+  }
+
+  .chat-room-info {
+    min-width: 0;
+    gap: 9px;
+  }
+
+  .room-icon {
     width: 36px !important;
     height: 36px !important;
     min-width: 36px !important;
+    border-radius: 10px;
+    font-size: 17px !important;
+  }
 
+  .chat-room-info h2 {
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 14px !important;
+  }
+
+  .chat-room-info p {
+    max-width: 170px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 10px !important;
+  }
+
+  .chat-header-actions {
+    gap: 7px !important;
+    flex-shrink: 0;
+  }
+
+  .chat-status {
+    font-size: 10px !important;
+    gap: 5px !important;
+  }
+
+  /* MESSAGES */
+
+  .messages-container {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .messages-inner {
+    width: 100% !important;
+    padding: 16px 10px 18px !important;
+  }
+
+  .msg-row {
+    margin-bottom: 13px !important;
+  }
+
+  .msg-content {
+    max-width: 84% !important;
+  }
+
+  .msg-header {
+    gap: 6px !important;
+    margin-bottom: 4px !important;
+  }
+
+  .msg-username {
+    font-size: 10px !important;
+  }
+
+  .msg-time {
+    font-size: 9px !important;
+  }
+
+  .msg-bubble {
+    padding: 9px 12px !important;
+    border-radius: 13px !important;
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+  }
+
+  /* COMPOSER */
+
+  .composer-area {
+    width: 100% !important;
     flex-shrink: 0 !important;
+    padding: 8px 9px calc(8px + env(safe-area-inset-bottom)) !important;
   }
 
-  #app:not(.hidden) .exit-button {
-    display: flex !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+  .composer {
+    width: 100% !important;
+    min-height: 48px !important;
+    padding: 5px !important;
+    gap: 5px !important;
+    border-radius: 15px !important;
   }
 
+  .composer textarea {
+    min-height: 36px !important;
+    max-height: 100px !important;
+    padding: 9px 4px !important;
+    font-size: 13px !important;
+    line-height: 18px !important;
+  }
+
+  .composer-button,
+  .send-button {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    border-radius: 10px !important;
+  }
+
+  /* EMOJI */
+
+  #emoji-picker {
+    left: 8px !important;
+    right: 8px !important;
+    bottom: 65px !important;
+    width: auto !important;
+    max-width: none !important;
+    max-height: 250px !important;
+    border-radius: 15px !important;
+    padding: 10px !important;
+  }
+
+  /* MEMBERS */
+
+  .members-panel {
+    position: absolute !important;
+    top: 60px !important;
+    right: 8px !important;
+    left: 8px !important;
+    width: auto !important;
+    max-height: calc(100dvh - 80px) !important;
+    border-radius: 16px !important;
+    z-index: 9999 !important;
+  }
+
+  .members-list {
+    max-height: calc(100dvh - 160px) !important;
+  }
+
+  /* JOIN / LOGIN */
+
+  .join-overlay {
+    width: 100%;
+    height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px 12px;
+  }
+
+  .join-glass-card {
+    width: min(460px, 100%) !important;
+  }
 }
-/* =====================================================
-   FINAL MOBILE LANDING LOGO FIX
-===================================================== */
 
-@media screen and (max-width: 700px) {
 
-  .join-overlay .landing-brand {
-      display: flex !important;
-      align-items: center !important;
-      visibility: visible !important;
-      opacity: 1 !important;
+/* SMALL PHONES */
+
+@media (max-width: 420px) {
+
+  .topbar {
+    padding: 0 8px !important;
   }
 
-  .join-overlay .landing-logo {
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-
-      width: 48px !important;
-      height: 48px !important;
-      min-width: 48px !important;
-
-      visibility: visible !important;
-      opacity: 1 !important;
+  .topbar-logo {
+    width: 33px !important;
+    height: 33px !important;
+    min-width: 33px !important;
   }
 
-  .join-overlay .landing-brand-text {
-      display: block !important;
-      visibility: visible !important;
-      opacity: 1 !important;
+  .topbar-title {
+    font-size: 14px !important;
+  }
+
+  .online-badge {
+    padding: 6px 7px !important;
+    font-size: 9px !important;
+  }
+
+  .header-action {
+    width: 33px !important;
+    height: 33px !important;
+    min-width: 33px !important;
+  }
+
+  .chat-header {
+    height: 58px !important;
+    min-height: 58px !important;
+    flex-basis: 58px !important;
+  }
+
+  .chat-room-info h2 {
+    max-width: 105px;
+  }
+
+  .chat-room-info p {
+    display: none !important;
+  }
+
+  .room-icon {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+  }
+
+  .chat-status {
+    display: none !important;
+  }
+
+  .messages-inner {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+
+  .msg-content {
+    max-width: 88% !important;
+  }
+
+  .msg-bubble {
+    font-size: 12.5px !important;
+    padding: 8px 10px !important;
+  }
+
+  .composer-area {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
   }
 }

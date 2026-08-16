@@ -338,29 +338,43 @@ if (
   // ====================================================
 
   socket.on("disconnect", () => {
+
     const user = users[socket.id];
 
     if (user) {
-        const roomId = user.room;
-
-        delete users[socket.id];
-
-        if (roomId) {
-            broadcastMembers(roomId);
-        }
-
-        console.log(
-            `${user.username} disconnected from ${user.roomName}`
-        );
+        removeUser(socket);
     }
 
-    console.log("Socket disconnected:", socket.id);
+    console.log(
+        "Socket disconnected:",
+        socket.id
+    );
 });
 
   // ====================================================
   // REMOVE USER
   // ====================================================
+  function removeUser(socket) {
 
+    const user = users[socket.id];
+
+    if (!user) {
+        return;
+    }
+
+    const roomId = user.room;
+
+    delete users[socket.id];
+
+    if (roomId) {
+        socket.leave(roomId);
+        broadcastMembers(roomId);
+    }
+
+    console.log(
+        `${user.username} left ${user.roomName}`
+    );
+}
   
 
   // ====================================================
