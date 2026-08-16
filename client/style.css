@@ -3382,55 +3382,96 @@ body {
   display: flex !important;
 }
 /* =====================================================
-   MOBILE CHAT TOPBAR FIX
+   FINAL MOBILE CHAT HEADER FIX
 ===================================================== */
 
 @media (max-width: 700px) {
 
+  #app:not(.hidden) {
+    width: 100% !important;
+    height: 100dvh !important;
+    min-height: 100dvh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+  }
+
   #app:not(.hidden) .topbar {
-      display: flex !important;
-      height: 64px !important;
-      padding: 0 12px !important;
-      flex-shrink: 0 !important;
-      position: relative !important;
-      z-index: 100 !important;
+    width: 100% !important;
+    height: 64px !important;
+    min-height: 64px !important;
+    flex: 0 0 64px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    padding: 0 12px !important;
+
+    position: relative !important;
+    z-index: 9999 !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
   }
 
   #app:not(.hidden) .topbar-brand {
-      display: flex !important;
-      gap: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+
+    min-width: 0 !important;
   }
 
   #app:not(.hidden) .topbar-logo {
-      width: 36px !important;
-      height: 36px !important;
-      font-size: 15px !important;
+    display: flex !important;
+
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+
+    font-size: 15px !important;
   }
 
   #app:not(.hidden) .topbar-title {
-      font-size: 15px !important;
+    display: block !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
   }
 
   #app:not(.hidden) .topbar-subtitle {
-      display: none !important;
+    display: none !important;
   }
 
   #app:not(.hidden) .topbar-actions {
-      display: flex !important;
-      gap: 6px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+
+    margin-left: auto !important;
   }
 
   #app:not(.hidden) .online-badge {
-      padding: 7px 9px !important;
-      font-size: 11px !important;
+    display: flex !important;
+
+    padding: 7px 8px !important;
+    font-size: 10px !important;
   }
 
   #app:not(.hidden) .header-action {
-      width: 36px !important;
-      height: 36px !important;
+    display: flex !important;
+
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+
+    flex-shrink: 0 !important;
   }
 
   #app:not(.hidden) .exit-button {
-      display: flex !important;
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
   }
+
 }
