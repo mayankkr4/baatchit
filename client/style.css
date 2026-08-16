@@ -3381,3 +3381,56 @@ body {
 #app:not(.hidden) {
   display: flex !important;
 }
+/* =====================================================
+   MOBILE CHAT TOPBAR FIX
+===================================================== */
+
+@media (max-width: 700px) {
+
+  #app:not(.hidden) .topbar {
+      display: flex !important;
+      height: 64px !important;
+      padding: 0 12px !important;
+      flex-shrink: 0 !important;
+      position: relative !important;
+      z-index: 100 !important;
+  }
+
+  #app:not(.hidden) .topbar-brand {
+      display: flex !important;
+      gap: 8px !important;
+  }
+
+  #app:not(.hidden) .topbar-logo {
+      width: 36px !important;
+      height: 36px !important;
+      font-size: 15px !important;
+  }
+
+  #app:not(.hidden) .topbar-title {
+      font-size: 15px !important;
+  }
+
+  #app:not(.hidden) .topbar-subtitle {
+      display: none !important;
+  }
+
+  #app:not(.hidden) .topbar-actions {
+      display: flex !important;
+      gap: 6px !important;
+  }
+
+  #app:not(.hidden) .online-badge {
+      padding: 7px 9px !important;
+      font-size: 11px !important;
+  }
+
+  #app:not(.hidden) .header-action {
+      width: 36px !important;
+      height: 36px !important;
+  }
+
+  #app:not(.hidden) .exit-button {
+      display: flex !important;
+  }
+}
